@@ -1,16 +1,43 @@
-# React + Vite
+# ⛽ Gürbüz Petrol
+### Müşteri, Veresiye ve İşletme Yönetim Sistemi
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Gürbüz Petrol için geliştirilen, günlük işletme süreçlerini dijital ortamda yönetmeyi amaçlayan modern ve kullanıcı dostu bir web uygulamasıdır.
 
-Currently, two official plugins are available:
+Uygulama; müşteri takibi, veresiye işlemleri, ödeme kayıtları ve vardiya yönetimini tek bir panel üzerinden kolayca gerçekleştirmeyi hedefler.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Özellikler
 
-## React Compiler
+- **Dashboard:** İşletmenin genel durumunu ve önemli verilerini görüntüleme.
+- **Müşteri Yönetimi:** Müşteri kayıtlarını oluşturma ve yönetme.
+- **Veresiye Takibi:** Müşterilerin borç ve alacak durumlarını takip etme.
+- **Ödeme Yönetimi:** Tahsilat ve ödeme işlemlerini kayıt altına alma.
+- **Vardiya Yönetimi:** Vardiya açma, kapatma ve vardiya süreçlerini takip etme.
+- **Ayarlar:** Uygulama yapılandırmalarını yönetme.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Kullanılan Teknolojiler
 
-## Expanding the ESLint configuration
+| Teknoloji | Kullanım |
+|---|---|
+| React | Kullanıcı arayüzü |
+| Vite | Geliştirme ve build aracı |
+| Tailwind CSS | Arayüz tasarımı |
+| React Router | Sayfa yönlendirmeleri |
+| React Icons | İkon kütüphanesi |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## 🎯 Projenin Amacı
+
+Küçük ve orta ölçekli işletmelerin günlük operasyonlarını kolaylaştırmak, manuel takip süreçlerini azaltmak ve işletme verilerini tek bir merkezden yönetilebilir hale getirmek.
+
+## 👨‍💻 Geliştirici
+
+**PythonerX5**
+
+GitHub: [@PythonerX5](https://github.com/PythonerX5)
+
+---
+
+<p align="center">
+  <strong>Gürbüz Petrol Yönetim Sistemi</strong><br/>
+  React ile geliştirilmiştir.
+</p>
